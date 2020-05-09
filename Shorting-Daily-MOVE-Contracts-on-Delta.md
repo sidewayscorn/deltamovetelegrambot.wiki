@@ -24,7 +24,9 @@ Other information which can help in trading BTC volatility:
 * Thursdays are also sometimes volatile especially NY open which is around 7:30 PM IST
 * Unplanned maintenance of one of the crypto exchanges that have good volume in BTC markets
 
-I will research about more things that can be added to the above list and also try to backtest few strategies. My experiment of shorting Daily MOVE contracts everyday resulted in 2 loss and other profitable trades. You can check the details on my twitter TL: [https://twitter.com/SidewaysCorn](https://twitter.com/SidewaysCorn)
+I will research about more things that can be added to the above list and also try to backtest few strategies. My experiment of shorting Daily MOVE contracts everyday resulted in 2 loss and other profitable trades.
+
+Twitter: [https://twitter.com/SidewaysCorn](https://twitter.com/SidewaysCorn)
 
 
 
